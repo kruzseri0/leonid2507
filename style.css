@@ -1,0 +1,65 @@
+.image {
+  margin:10px 400px 10px 400px;
+}
+body {
+  background: #212121;
+}
+.navigation {
+  display: flex;
+  justify-content: space-between;
+}
+a {
+  border-radius: 10px;
+  border: #FFEB3B 3px solid;
+    background: #E53935;
+  font-size:30px ;
+    text-decoration: none;
+  padding: 15px;
+}
+h1 {
+  text-align: center;
+  background:#FFEB3B;
+  border: #E53935 4px dashed;
+  padding: 15px 10px 15px 10px;
+  margin: 8px 500px 8px 500px;
+  border-radius: 4px;
+}
+.catalog {
+  background:#FFF5EE;
+  border: #DDA0DD 4px solid;
+  text-align: right;
+}
+a hover {
+  border-radius: 10px;
+  border: #00FF00 3px solid;
+    background: 	#4682B4;
+  font-size:30px ;
+    text-decoration: none;
+  padding: 15px;
+}
+.weekpick {
+    background:#E0FFFF;
+  border: #00FA9A 4px dashed;
+  text-align: center;
+}
+.otziv {
+  background: #FF00FF;
+  border: #F0E68C 3px solid;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 10px 900px 10px 10px;
+}
+footer {
+ border-top: solid 2px #9370DB;
+  text-align: center;
+  color: #FFDEAD;
+  background: #808000;
+}
+.navigation0 {
+ text-align: center; 
+  color: #ADD8E6;
+}
+.opisanie {
+text-align: center;
+  color:#AFEEEE;
+}
